@@ -67,7 +67,7 @@ def HeapSort(lst):
         lst[k] = lst[0]
         print(lst)
         f = 0
-        if k is 1:
+        if k == 1:
             s = -1
         else:
             s = 1
@@ -109,7 +109,7 @@ def QuickSort(lst, L, R):
 
 
 def reto1(i):
-    if i is len(lst):
+    if i == len(lst):
         i = 0
     return i
 
@@ -180,7 +180,7 @@ class Nhap:
         self.io = input()
 
     def check(self):
-        if self.io is 'A':
+        if self.io == 'A':
             
             a = Label(root, text="SẮP XẾP NỔI BỌT")
             a.config(anchor=W, justify="center")
@@ -188,7 +188,7 @@ class Nhap:
             cv.update()
             return bubbleSort(lst)
 
-        elif self.io is 'B':
+        elif self.io == 'B':
 
             a = Label(root, text="SẮP XẾP LỰA CHỌN")
             a.config(anchor=W, justify="center")
@@ -196,7 +196,7 @@ class Nhap:
             cv.update()
             return selectionSort(lst)
 
-        elif self.io is 'C':
+        elif self.io == 'C':
 
             a = Label(root, text="SẮP XẾP CHÈN")
             a.config(anchor=W, justify="center")
@@ -204,7 +204,7 @@ class Nhap:
             cv.update()
             return InsertionSort(lst)
 
-        elif self.io is 'D':
+        elif self.io == 'D':
 
             a = Label(root, text="ĐỔI CHỖ TRỰC TIẾP")
             a.config(anchor=W, justify="center")
@@ -212,7 +212,7 @@ class Nhap:
             cv.update()
             return InterChangeSort(lst)
 
-        elif self.io is 'E':
+        elif self.io == 'E':
 
             a = Label(root, text="SẮP XẾP VUN ĐỐNG")
             a.config(anchor=W, justify="center")
@@ -220,7 +220,7 @@ class Nhap:
             cv.update()
             return HeapSort(lst)
 
-        elif self.io is 'F':
+        elif self.io == 'F':
 
             a = Label(root, text="SẮP XẾP NHANH")
             a.config(anchor=W, justify="center")
